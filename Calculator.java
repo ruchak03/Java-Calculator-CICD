@@ -56,3 +56,5 @@ public class Calculator {
         System.out.println("Calculator closed.");
     }
 }
+
+System.out.println("Running through GitHub CI/CD");
