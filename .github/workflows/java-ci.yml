@@ -24,4 +24,5 @@ jobs:
         run: javac -d out Calculator.java
 
       - name: Smoke test addition
-        run: printf '+\n8\n2\nq\n' | java -cp out Calculator | grep -F 'Result: 10.0'
+        run: |
+          printf '+\n8\n2\nq\n' | java -cp out Calculator | grep -F 'Result: 10.0'
