@@ -53,6 +53,6 @@ public class Calculator {
         }
 
         scanner.close();
-        System.out.
+        System.out.println("Calculator closed.");
     }
 }
